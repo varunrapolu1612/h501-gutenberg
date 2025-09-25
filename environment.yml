@@ -1,0 +1,40 @@
+name: h501-gutenberg
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+    - ipykernel
+    - jupyterlab
+    - notebook
+    - pandas
+    - numpy
+    - scipy
+    - matplotlib
+    - seaborn
+    - scikit-learn
+    - tqdm
+    - requests
+    - beautifulsoup4
+    - lxml
+    - ipywidgets
+    - plotly
+    - gensim
+    - nltk
+    - spacy
+    - pyarrow
+    - sqlalchemy
+    - pytest
+    - black
+    - isort
+    - pre-commit
+
+# Notes:
+# - Python 3.12 chosen (security status recommended). Adjust to a different micro/patch
+#   if you need conda-forge or a specific build (e.g., python=3.12.4).
+# - All packages are listed under `pip:` per your instruction. If you prefer native
+#   wheels from conda for some packages (faster, binary builds), move them out of pip
+#   and list them directly under `dependencies:`.
+# - To create this environment with conda: `conda env create -f h501-gutenberg.yml`
+# - To activate: `conda activate h501-gutenberg`
